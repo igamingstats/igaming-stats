@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.igamingstats/igaming-stats",
+  "title": "iGaming Stats MCP",
+  "description": "Casino and gambling industry statistics with sources, updated weekly. Free, read-only, no auth.",
+  "version": "1.0.0",
+  "websiteUrl": "https://casino.rip/docs/mcp",
+  "repository": {
+    "url": "https://github.com/igamingstats/igaming-stats",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://casino.rip/mcp"
+    }
+  ]
+}
