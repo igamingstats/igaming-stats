@@ -1,0 +1,22 @@
+{
+  "name": "igaming-stats",
+  "displayName": "iGaming Stats",
+  "version": "1.0.0",
+  "description": "Casino and gambling industry statistics with sources, updated weekly: the iGaming Stats MCP server plus a skill for finding, checking and citing the figures.",
+  "author": {
+    "name": "iGaming Stats",
+    "url": "https://github.com/igamingstats"
+  },
+  "homepage": "https://casino.rip/docs/mcp",
+  "repository": "https://github.com/igamingstats/igaming-stats",
+  "license": "MIT",
+  "keywords": [
+    "igaming",
+    "gambling",
+    "casino",
+    "statistics",
+    "data",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://casino.rip/privacy-policy"
+}

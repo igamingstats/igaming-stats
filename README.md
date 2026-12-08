@@ -27,6 +27,21 @@ Works in Claude on the web, desktop and mobile.
 
 ### Claude Code
 
+Install the plugin, which adds the server and the [igaming-stats skill](#skill):
+
+```text
+/plugin install igaming-stats --marketplace igamingstats/igaming-stats
+```
+
+On Claude Code before 2.1.275, add the marketplace first:
+
+```text
+/plugin marketplace add igamingstats/igaming-stats
+/plugin install igaming-stats@igaming-stats
+```
+
+Or add only the server:
+
 ```bash
 claude mcp add --transport http igaming-stats https://casino.rip/mcp
 ```
@@ -59,6 +74,18 @@ Any client that supports remote servers over Streamable HTTP works, with no head
   }
 }
 ```
+
+## Skill
+
+[`skills/igaming-stats`](skills/igaming-stats/SKILL.md) is an [Agent Skill](https://agentskills.io) that tells an AI agent how to find, check and cite the figures: which tool to call, how to keep estimates and forecasts apart from reported results, how not to mix up GGR, handle and company revenue, and how to credit the source. It uses the MCP server when it is connected and the public [JSON data set](https://casino.rip/data/casino-statistics.json) when it is not.
+
+The Claude Code plugin above includes it. For other agents that read skills, with the [skills](https://skills.sh) installer:
+
+```bash
+npx skills add igamingstats/igaming-stats
+```
+
+Or copy the `skills/igaming-stats` folder into your agent's skills folder, such as `~/.claude/skills/`.
 
 ## Try asking
 
@@ -141,6 +168,8 @@ Questions, a figure that looks wrong or a client that will not connect: [open an
 The server runs at casino.rip; this repository holds its public description:
 
 - [`server.json`](server.json): the entry in the [official MCP Registry](https://registry.modelcontextprotocol.io).
+- [`skills/igaming-stats`](skills/igaming-stats): the Agent Skill.
+- [`.claude-plugin`](.claude-plugin) and [`.mcp.json`](.mcp.json): the Claude Code plugin and the marketplace that lists it.
 - [`glama.json`](glama.json): the maintainers of the [Glama](https://glama.ai/mcp/servers) listing.
 - [`.github/workflows/publish-mcp.yml`](.github/workflows/publish-mcp.yml): publishes `server.json` to the MCP Registry when a `v*` tag is pushed.
 

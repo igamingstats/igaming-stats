@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "igaming-stats": {
+      "type": "http",
+      "url": "https://casino.rip/mcp"
+    }
+  }
+}

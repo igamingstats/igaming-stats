@@ -1,0 +1,22 @@
+{
+  "name": "igaming-stats",
+  "description": "iGaming Stats: casino and gambling industry statistics with sources for Claude Code.",
+  "owner": {
+    "name": "iGaming Stats",
+    "url": "https://github.com/igamingstats"
+  },
+  "plugins": [
+    {
+      "name": "igaming-stats",
+      "source": "./",
+      "description": "Casino and gambling industry statistics with sources, updated weekly: the iGaming Stats MCP server plus a skill for finding, checking and citing the figures.",
+      "category": "data",
+      "tags": [
+        "igaming",
+        "gambling",
+        "casino",
+        "statistics"
+      ]
+    }
+  ]
+}
